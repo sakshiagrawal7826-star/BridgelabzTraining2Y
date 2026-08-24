@@ -1,0 +1,31 @@
+DSA Practice Sheet
+Section 1: Pseudocode
+PC-1
+PC-1: Prime Number Checker
+START
+Input N
+if N <= 1
+Print "Not Prime"
+Else
+Set prime = true
+for i = 2 to sqrt(N)
+If N % i == 0
+Set prime = false
+Break
+
+If prime== true
+print "Prime"
+Else
+print "Not  Prime"
+END
+
+PC-2
+PC-2: Number Digit Reversal
+START
+Input N
+Set reverse = 0
+While N > 0
+digit = N % 10
+reverse = reverse * 10 + digit
+N = N / 10
+Print reverse END
